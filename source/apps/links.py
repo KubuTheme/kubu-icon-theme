@@ -401,6 +401,8 @@ links = {
         "Bambu_Studio_ubuntu-24.04_PR-8184",
         "bambu-lab",
         "bambulab",
+        "BambuStudio",
+        "bambu-studio",
     ],
 }
 
