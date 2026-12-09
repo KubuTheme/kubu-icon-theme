@@ -404,6 +404,11 @@ links = {
         "BambuStudio",
         "bambu-studio",
     ],
+    "altium-designer": [
+        "altium",
+        "AltiumDesigner",
+        "steam_app_altium",     # Window class under Wine (Bottles, SteamAppId=altium)
+    ],
 }
 
 libreoffice_apps = ['base', 'calc', 'draw', 'impress', 'math', 'oasis-web', 'template', 'writer']
